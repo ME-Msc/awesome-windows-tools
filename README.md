@@ -16,6 +16,7 @@
 - [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh): Shell prompt renderer.
 - [clink](https://github.com/chrisant996/clink): Auto-suggestions for your command line.
 - [CCleaner](https://www.ccleaner.com/ccleaner): Clean up your PC, clean the registry when uninstalling software.
+- [CacheSluice](https://github.com/dxin404/CacheSluice-c-drive-cleaner): Open-source C drive cache cleaner for Windows with rule-based discovery, confidence tiers, protected user data and no telemetry.
 - [IDM](https://www.internetdownloadmanager.com/): Speed up downloads and manage them efficiently.
 - [Clash](https://github.com/clashdownload/Clash): VPN client for privacy and bypassing restrictions.
 - [Keyviz](https://mularahul.github.io/keyviz/): Visualize your keystrokes ⌨️ and 🖱️ mouse actions in real-time.
